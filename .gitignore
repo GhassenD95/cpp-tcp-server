@@ -1,0 +1,15 @@
+# build output
+build/
+
+# clangd / lsp caches
+.cache/
+compile_commands.json
+
+# editor
+.vscode/
+.idea/
+
+# compiled binaries
+*.o
+*.a
+*.out
